@@ -19,6 +19,8 @@ Native macOS menu bar app for clearing screenshot clutter off your Desktop while
 
 This project is currently source-first. Build it locally on your Mac and run the generated menu bar app.
 
+For the recommended install and optional release-artifact path, see [docs/DISTRIBUTION.md](docs/DISTRIBUTION.md).
+
 ## Requirements
 
 - macOS 14 or later
@@ -80,4 +82,10 @@ Build and install into `/Applications`:
 
 ```bash
 ./scripts/install-app.sh
+```
+
+Create local release artifacts for sharing or testing:
+
+```bash
+./scripts/package-release.sh
 ```
